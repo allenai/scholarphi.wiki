@@ -1,1 +1,1 @@
-Welcome to the scholar-reader wiki!
+This wiki contains a potpourri of notes that are relevant to code development. It can be considered rough developer documentation, though is not expected to be complete nor well-maintained.
